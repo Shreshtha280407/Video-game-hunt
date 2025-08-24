@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIDEO GAME INFO APP</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body style="background: linear-gradient(135deg, #1e0037, #2b0066, #45009d);">
+    <!--header-->
+    <header>
+    <h1>🎮 VIDEO GAME HUNT 🎮</h1>
+    <p>!!Search, Explore and  have Fun!!🥳</p>
+    </header>
+
+    <!--Main content-->
+    <main>
+        <!-- Search section-->
+         <section class="search-container"> <input type="text" id="searchBox" placeholder="Search a game...">
+        <button id="searchBtn">Search</button>
+    </section>
+
+    <!--result section-->
+    <section id="games" class="results"></section>
+
+    <!--pagination controls-->
+    <div class="pagination">
+        <button id="prevBtn"monclick="changePage(-1)">Prev</button>
+        <span id="pageNumber">1</span>
+        <button id="nextBtn" onclick="changePage(1)"> Next</button>
+    </div>
+    </main>
+
+    <!--footer-->
+    <footer>
+        <p> Made with love for hackathon 🙇| SHRESHTHA | Powered by RAWG video games Database API</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
